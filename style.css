@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Substitua a URL abaixo pelo link da imagem de fundo gerada */
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://api.deepai.org/job-view-file/60c6d9d1-0f7e-4b9a-9e5b-388f7b5f1a5b/outputs/output.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 800px;
+    padding: 20px;
+    padding-bottom: 120px; /* Espaço para o rodapé fixo */
+    z-index: 10;
+}
+
+.header h1 {
+    font-size: clamp(1.5rem, 5vw, 2.5rem); /* Ajusta fonte conforme a tela */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    margin-bottom: 10px;
+}
+
+.mural {
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 500px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+}
+
+.card.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card p {
+    font-size: clamp(1rem, 4vw, 1.25rem);
+    line-height: 1.6;
+}
+
+button {
+    background-color: #6c5ce7;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: auto;
+}
+
+button:hover {
+    background-color: #a29bfe;
+    transform: scale(1.05);
+}
+
+/* Card de Ouro Responsivo */
+.card.gold-card {
+    background: linear-gradient(145deg, #f5f5f5, #fdfdfd);
+    border: 3px solid #b8860b;
+    color: #4a3b00;
+}
+
+.footer-creditos {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 0; /* Aumentei um pouco o respiro */
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    
+    /* Mágica para centralizar tudo */
+    display: flex;
+    flex-direction: column; /* Coloca o texto em cima e ícones embaixo */
+    align-items: center;    /* Centraliza na horizontal */
+    justify-content: center; /* Centraliza na vertical */
+    
+    z-index: 1000;
+}
+
+.footer-creditos p {
+    margin: 0; /* Remove margens que podem desalinhá-lo */
+    padding: 0;
+    width: 100%;
+    text-align: center;
+    color: black;
+}
+
+.social-links {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center; /* Garante que os ícones fiquem no meio */
+    gap: 25px;
+    width: 100%;
+}
